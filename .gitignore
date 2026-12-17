@@ -1,0 +1,5 @@
+# Banco de dados local nunca vai para o GitHub
+data/*.db
+data/*.sqlite
+*.db
+*.sqlite
