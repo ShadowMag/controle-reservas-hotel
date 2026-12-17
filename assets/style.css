@@ -1,0 +1,53 @@
+/* Hotel Horizonte — visual azul-marinho e dourado, responsivo e offline. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, 'Times New Roman', serif; background: #f6f3ec; color: #222; }
+.faixa-estudo { background: #c9a86a; color: #0f2a44; text-align: center; font-size: 13px; padding: 6px 10px; font-family: Arial, sans-serif; }
+.topo { background: #0f2a44; color: #fff; padding: 18px 24px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
+.logo { color: #fff; text-decoration: none; font-size: 28px; letter-spacing: 1px; }
+.logo span { color: #c9a86a; }
+.topo nav { display: flex; flex-wrap: wrap; gap: 16px; font-family: Arial, sans-serif; font-size: 14px; }
+.topo nav a { color: #e8eef5; text-decoration: none; }
+.topo nav a:hover { color: #c9a86a; }
+.conteudo { max-width: 1100px; margin: 0 auto; padding: 28px 18px 48px; }
+h1 { color: #0f2a44; margin: 0 0 8px; }
+h2 { color: #0f2a44; margin-top: 32px; }
+.subtitulo { color: #555; margin-top: 0; }
+.hero { background: linear-gradient(135deg, #0f2a44, #1d4468); color: #fff; border-radius: 14px; padding: 42px 30px; text-align: center; }
+.hero h1 { color: #fff; font-size: 38px; }
+.hero p { color: #d7e2ee; }
+.botao { display: inline-block; background: #c9a86a; color: #0f2a44; border: none; border-radius: 8px; padding: 11px 22px; font-family: Arial, sans-serif; font-weight: bold; font-size: 15px; text-decoration: none; cursor: pointer; }
+.botao:hover { background: #dbbc7f; }
+.botao.secundario { background: #0f2a44; color: #fff; }
+.botao.perigo { background: #a33; color: #fff; }
+.botao.pequeno { padding: 6px 12px; font-size: 13px; }
+.grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; margin-top: 20px; }
+.cartao { background: #fff; border: 1px solid #e3dccb; border-top: 4px solid #c9a86a; border-radius: 12px; padding: 20px; }
+.cartao h3 { margin: 0 0 6px; color: #0f2a44; }
+.diaria { font-size: 24px; color: #0f2a44; font-weight: bold; }
+.diaria small { font-size: 13px; color: #777; font-weight: normal; }
+.selo { display: inline-block; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; padding: 3px 10px; border-radius: 999px; background: #e8eef5; color: #0f2a44; }
+.selo.pendente { background: #f7e3b0; } .selo.confirmada { background: #cde8cd; }
+.selo.hospedado { background: #bcd6f2; } .selo.finalizada { background: #ddd; }
+.selo.cancelada { background: #f2c4c4; } .selo.livre { background: #cde8cd; }
+.selo.ocupado { background: #bcd6f2; } .selo.limpeza { background: #f7e3b0; }
+.selo.manutencao { background: #f2c4c4; }
+form.caixa, .caixa { background: #fff; border: 1px solid #e3dccb; border-radius: 12px; padding: 22px; margin-top: 20px; }
+label { display: block; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; color: #0f2a44; margin: 14px 0 5px; }
+input, select, textarea { width: 100%; padding: 10px; border: 1px solid #c8c2b2; border-radius: 8px; font-size: 15px; font-family: Arial, sans-serif; }
+.linha { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+.aviso { border-radius: 10px; padding: 14px 18px; margin-bottom: 20px; font-family: Arial, sans-serif; }
+.aviso.ok { background: #dff0df; border: 1px solid #8fbf8f; }
+.aviso.erro { background: #f8dede; border: 1px solid #d99; }
+table { width: 100%; border-collapse: collapse; background: #fff; font-family: Arial, sans-serif; font-size: 14px; }
+th, td { border: 1px solid #e3dccb; padding: 9px 10px; text-align: left; }
+th { background: #0f2a44; color: #fff; }
+.rolagem { overflow-x: auto; margin-top: 16px; border-radius: 10px; }
+.acoes form { display: inline; }
+.indicadores { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 20px; }
+.indicador { background: #0f2a44; color: #fff; border-radius: 12px; padding: 20px; }
+.indicador .valor { font-size: 32px; color: #c9a86a; font-weight: bold; }
+.indicador .rotulo { font-family: Arial, sans-serif; font-size: 13px; color: #d7e2ee; }
+.mapa td.ocupado { background: #bcd6f2; } .mapa td.reservado { background: #cde8cd; }
+.mapa td.pendente { background: #f7e3b0; } .mapa td.livre { background: #fff; }
+.rodape { background: #0f2a44; color: #d7e2ee; text-align: center; padding: 22px; font-family: Arial, sans-serif; font-size: 13px; }
+.codigo { font-size: 26px; letter-spacing: 2px; color: #0f2a44; font-weight: bold; }
